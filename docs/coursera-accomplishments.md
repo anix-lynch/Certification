@@ -2,7 +2,7 @@
 
 **Source:** Coursera My Learning → Certificates (verified via Coursera GraphQL API)  
 **CSV Export:** [`docs/coursera_certificates_48.csv`](coursera_certificates_48.csv)  
-**Gallery:** [gozeroshot.dev/certifications](https://gozeroshot.dev/certifications)
+**Gallery:** [gozeroshot.dev/credentials](https://gozeroshot.dev/credentials)
 
 ---
 

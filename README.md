@@ -1,7 +1,7 @@
 # Certifications — Anix Lynch
 
-Credentials only. Each one links to the issuer's verify page and the certificate file.
-Gallery: [gozeroshot.dev/certifications](https://gozeroshot.dev/certifications)
+Professional credentials with issuer verification links or archived certificate evidence.
+Gallery: [gozeroshot.dev/credentials](https://gozeroshot.dev/credentials)
 
 ## Professional certificates
 
@@ -12,7 +12,7 @@ Gallery: [gozeroshot.dev/certifications](https://gozeroshot.dev/certifications)
 | IBM RAG and Agentic AI Professional Certificate (8 courses) | IBM · Coursera | 2025-12-02 | `JXLDF28XUOMZ` | [verify](https://www.coursera.org/account/accomplishments/specialization/JXLDF28XUOMZ) | [PDF](certification/coursera/pdf/IBM_RAG_Agentic_AI_JXLDF28XUOMZ.pdf) |
 | Meta Data Analyst Professional Certificate (5 courses) | Meta · Coursera | 2025-07-13 | `J2IM7FBE1LDE` | [verify](https://www.coursera.org/account/accomplishments/specialization/J2IM7FBE1LDE) | [PDF](certification/coursera/pdf/Meta_Data_Analyst_J2IM7FBE1LDE.pdf) |
 | HubSpot Revenue Operations Certified | HubSpot Academy | Valid Mar 2026 – Apr 2027 | — | — | [image](other_jpg/HubSpot_RevOps_Certificate.png) |
-| Certified ScrumMaster (CSM) | Scrum Alliance | 2012 | — | — | [PDF](certification/other/ScrumAlliance_CSM_Certificate.pdf) |
+| Certified ScrumMaster (CSM) | Scrum Alliance | Aug 2012 (expired Aug 2014) | — | — | [PDF](certification/other/ScrumAlliance_CSM_Certificate.pdf) |
 
 ## Education & language
 
